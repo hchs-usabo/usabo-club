@@ -24,13 +24,4 @@ const RESOURCES = [
     desc: "Water, carbon, and the four classes of macromolecules.",
     date: "2026-11-19"
   }
-  {
-    title: "Unit 2: The Cell study guide",
-    unit: 2,
-    type: "guide",
-    format: "pdf",
-    url: "pdfs/usabo-unit-2.pdf",
-    desc: "Structure,transformations,energy,and cell division.",
-    date: "2026-12-25"
-  }
 ];
