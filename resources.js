@@ -30,7 +30,7 @@ const RESOURCES = [
     type: "guide",
     format: "pdf",
     url: "pdfs/usabo-unit-2.pdf",
-    desc: "Cell structure,energy,and division.",
+    desc: "Cell structure, energy, division, and signaling.",
     date: "2026-12-25"
   }
 ];
