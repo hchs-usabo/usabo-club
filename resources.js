@@ -36,7 +36,7 @@ const RESOURCES = [
 {
     title: "Unit 1: The Chemistry of Life Practice Set",
     unit: 1,
-    type: "exam",
+    type: "practice",
     format: "pdf",
     url: "pdfs/usabo-unit-1-practice-set",
     desc: "USABO Unit 1 Practice Questions.",
