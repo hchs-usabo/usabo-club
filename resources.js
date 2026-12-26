@@ -38,7 +38,7 @@ const RESOURCES = [
     unit: 1,
     type: "practice",
     format: "pdf",
-    url: "pdfs/usabo-unit-1-practice-set",
+    url: "pdfs/usabo-unit-1-practice-set.pdf",
     desc: "USABO Unit 1 Practice Questions.",
     date: "2026-12-25"
   }
