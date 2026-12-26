@@ -23,5 +23,14 @@ const RESOURCES = [
     url: "pdfs/usabo unit 1-the chemistry of life-study guide.pdf",
     desc: "Water, carbon, and the four classes of macromolecules.",
     date: "2026-11-19"
+  },
+ {
+    title: "Unit 2: The Cell study guide",
+    unit: 2,
+    type: "guide",
+    format: "pdf",
+    url: "pdfs/usabo-unit-2.pdf",
+    desc: "Cell structure,energy,and division.",
+    date: "2026-12-25"
   }
 ];
