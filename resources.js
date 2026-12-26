@@ -32,5 +32,14 @@ const RESOURCES = [
     url: "pdfs/usabo-unit-2.pdf",
     desc: "Cell structure, energy, division, and signaling.",
     date: "2026-12-25"
+  },
+{
+    title: "Unit 1: The Chemistry of Life Practice Set",
+    unit: 1,
+    type: "exam",
+    format: "pdf",
+    url: "pdfs/usabo-unit-1-practice-set",
+    desc: "USABO Unit 1 Practice Questions.",
+    date: "2026-12-25"
   }
 ];
