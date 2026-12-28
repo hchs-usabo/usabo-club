@@ -282,6 +282,15 @@ navLinks.addEventListener("click", e => {
 });
 
 render();
+<script>
+  fetch('https://api.counterapi.dev/v1/usabo-club/visits/up')
+    .then(res => res.json())
+    .then(data => {
+      document.getElementById('visit-count').innerText = data.count;
+    })
+    .catch(() => {
+      document.getElementById('visit-count').innerText = '—';
+    });
 </script>
 </body>
 </html>
