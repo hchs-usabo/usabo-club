@@ -280,8 +280,8 @@ navLinks.addEventListener("click", e => {
   if (e.target.tagName === "A") { navLinks.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false"); }
 });
 
+render();
 fetch('https://api.counterapi.dev/v2/dharuns-team-6652/usabo-club-visits/up').catch(() => {});
-</script>
 </script>
 </body>
 </html>
